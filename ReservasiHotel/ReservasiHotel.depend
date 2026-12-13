@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1796901108 source:d:\onedrive - smk negeri 2 tanah grogot\documents\mata kuliah zia\semester 3\struktur data\c++\reservasihotel\main.cpp
+	"mll_hotel.h"
+	<iostream>
+
+1796825642 d:\onedrive - smk negeri 2 tanah grogot\documents\mata kuliah zia\semester 3\struktur data\c++\reservasihotel\mll_hotel.h
+	<string>
+
+1796901032 source:d:\onedrive - smk negeri 2 tanah grogot\documents\mata kuliah zia\semester 3\struktur data\c++\reservasihotel\mll_hotel.cpp
+	"mll_hotel.h"
+	<iostream>
+
